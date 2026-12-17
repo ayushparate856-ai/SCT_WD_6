@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>My To-Do List</h1>
+            <p>Organize your day, one task at a time.</p>
+        </header>
+
+        <section class="task-form">
+            <h2 id="formTitle">Add a New Task</h2>
+
+            <input type="text" id="taskInput"
+                placeholder="Enter your task..." maxlength="100">
+
+            <select id="categoryInput">
+                <option value="Personal">Personal</option>
+                <option value="Work">Work</option>
+                <option value="Study">Study</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="dateInput">Due date and time</label>
+            <input type="datetime-local" id="dateInput">
+
+            <div class="form-buttons">
+                <button id="saveBtn">Add Task</button>
+                <button id="cancelBtn" class="cancel hidden">Cancel</button>
+            </div>
+        </section>
+
+        <section class="task-summary">
+            <div>
+                <span>Total</span>
+                <strong id="totalCount">0</strong>
+            </div>
+            <div>
+                <span>Pending</span>
+                <strong id="pendingCount">0</strong>
+            </div>
+            <div>
+                <span>Completed</span>
+                <strong id="completedCount">0</strong>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <div class="filter-buttons">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="pending">Pending</button>
+                <button class="filter" data-filter="completed">Completed</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage">No tasks yet. Add your first task!</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
